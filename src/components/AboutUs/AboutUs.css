@@ -1,0 +1,19 @@
+.about-us {
+  position: relative;
+  z-index: 1;
+  background-color: #ffffff;
+  padding: 60px 15%;
+}
+
+.about-us h2 {
+  color: #2e7d32;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.about-us p {
+  color: #333333;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}

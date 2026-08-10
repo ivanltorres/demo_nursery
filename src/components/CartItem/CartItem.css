@@ -1,0 +1,143 @@
+.cart-page {
+  padding: 40px 5%;
+  min-height: 80vh;
+}
+
+.cart-title {
+  color: #2e7d32;
+  margin-bottom: 8px;
+}
+
+.cart-total-amount {
+  color: #33691e;
+  margin-bottom: 28px;
+}
+
+.empty-cart-message {
+  color: #757575;
+  font-size: 1.1rem;
+  margin: 40px 0;
+}
+
+.cart-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cart-item-thumbnail {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.cart-item-name {
+  margin-bottom: 6px;
+  color: #1b1b1b;
+}
+
+.cart-item-unit-price {
+  color: #616161;
+  margin-bottom: 10px;
+}
+
+.cart-item-quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.quantity-button {
+  background-color: #7cb342;
+  color: #ffffff;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.quantity-button:hover {
+  background-color: #558b2f;
+}
+
+.quantity-value {
+  font-weight: 600;
+  min-width: 20px;
+  text-align: center;
+}
+
+.cart-item-subtotal {
+  font-weight: 700;
+  color: #33691e;
+  margin-bottom: 10px;
+}
+
+.remove-button {
+  background-color: #e53935;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.remove-button:hover {
+  background-color: #c62828;
+}
+
+.cart-actions {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.continue-shopping-button,
+.checkout-button {
+  border: none;
+  padding: 12px 24px;
+  border-radius: 24px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.continue-shopping-button {
+  background-color: #ffffff;
+  color: #2e7d32;
+  border: 2px solid #2e7d32;
+}
+
+.continue-shopping-button:hover {
+  background-color: #e8f5e9;
+}
+
+.checkout-button {
+  background-color: #2e7d32;
+  color: #ffffff;
+}
+
+.checkout-button:hover {
+  background-color: #1b5e20;
+}
